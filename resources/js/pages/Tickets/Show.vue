@@ -112,7 +112,7 @@
                             </div>
                             <div class="col-span-full">
                                 <div class="flex">
-                                    <a :href="`http://new-lk-ur.ulenergo.ru/ue/auth?username=${ticket.user.username}`" target="_blank" class="flex items-center gap-2 text-primary-500 hover:text-primary-600">
+                                    <a :href="`http://b2b.ulenergo.ru/ue/auth?username=${ticket.user.username}`" target="_blank" class="flex items-center gap-2 text-primary-500 hover:text-primary-600">
                                         <ExternalLinkIcon class="shrink-0 size-4" />
                                         Войти под пользователем в личный кабинет
                                     </a>
