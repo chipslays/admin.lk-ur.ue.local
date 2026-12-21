@@ -50,7 +50,7 @@ return [
 
         'lk' => [
             'driver' => 'local',
-            'root' => env('LK_PROJECT_PATH') . '/storage/app',
+            'root' => env('LK_PROJECT_PATH') . '/storage/app/private',
             // 'visibility' => 'private',
             'throw' => false,
             'report' => false,
